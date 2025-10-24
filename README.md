@@ -22,7 +22,7 @@ This repository provides the official implementation of ESPC-MIL Model.
 ## ✨Architecture of ESPC-MIL
 An overview of our method is presented in Fig. 1.
 
-<img src="[ESPC-MIL.png](https://github.com/CYWang-kayla/ESPC-MIL-Model/blob/main/documents/ESPC-MIL.png)" style="zoom: 67%;" />
+![Image text](https://github.com/CYWang-kayla/ESPC-MIL-Model/blob/main/documents/ESPC-MIL.png)
 
 Fig. 1 The framework of elliptical shape prior constraint multiple instance learning (ESPC-MIL). The multiple instance learning based on elliptic shape prior constraint implement weakly supervised segmentation under elliptical boundary annotations.
 
