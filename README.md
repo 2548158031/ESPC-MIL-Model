@@ -22,7 +22,7 @@ This repository provides the official implementation of ESPC-MIL Model.
 ## ✨Architecture of ESPC-MIL
 An overview of our method is presented in Fig. 1.
 
-<img src="README.assets/ESPC-MIL.png" style="zoom: 67%;" />
+<img src="[ESPC-MIL.png](https://github.com/CYWang-kayla/ESPC-MIL-Model/blob/main/documents/ESPC-MIL.png)" style="zoom: 67%;" />
 
 Fig. 1 The framework of elliptical shape prior constraint multiple instance learning (ESPC-MIL). The multiple instance learning based on elliptic shape prior constraint implement weakly supervised segmentation under elliptical boundary annotations.
 
@@ -35,7 +35,7 @@ Fig. 1 The framework of elliptical shape prior constraint multiple instance lear
 |    1 |  Breast (BUSI)  |  Open   |  647  |  Breast tumor   | [BUSI](https://www.kaggle.com/datasets/subhajournal/busi-breast-ultrasound-images-dataset) |
 |    2 | Achilles tendon | Private |  555  | Achilles tendon |                              -                               |
 |    3 |  Median nerve   | Private |  875  |  Median nerve   |                              -                               |
-|    4 |     Breast      | Breast  |  674  |     Breast      |                                                              |
+|    4 |     Breast      | Breast  |  674  |  Breast tumor   |                              -                               |
 
 
 
